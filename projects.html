@@ -276,7 +276,7 @@
 
   <script src="site-shell.js"></script>
   <script src="utils.js"></script>
-  <script src="data.js?v=20260831"></script>
+  <script src="data.js?v=20261201"></script>
 
   <script>
     document.addEventListener("DOMContentLoaded", function () {
@@ -330,6 +330,7 @@
 
           <div class="project-links">
             ${githubLink}
+            ${project.paper ? `<a href="${project.paper}" target="_blank" rel="noopener">arXiv preprint</a>` : ""}
             ${demoLink}
           </div>
         `;

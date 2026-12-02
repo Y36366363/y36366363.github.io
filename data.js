@@ -1,6 +1,28 @@
 // Publications
 const publications = [
   {
+    title: "Inference for robust-reference distance-profile correlation: regular theory and finite-sample behavior",
+    authors: "<b>Jialiang Yao</b> and Johan F. Hoorn",
+    venue: "arXiv:2612.00297 [stat.ME], 2026",
+    links: [
+      { text: "arXiv", url: "https://arxiv.org/abs/2612.00297" },
+      { text: "Code and verification", url: "https://github.com/Y36366363/rho_p" }
+    ],
+    abstract: "Distance-profile correlation measures whether the same units depart strongly from their marginal reference levels, regardless of the direction of departure. We study an estimator that fits, in each margin, a Huber location at a scale set by the median and the median absolute deviation (MAD), and then correlates the absolute deviations from these references. For independent and identically distributed pairs from a fixed law that satisfies regularity conditions, we derive the complete influence function and a consistent plug-in variance estimator. The influence function carries uncertainty through the median, the MAD, the Huber location and the joint moments of the two distances, and it keeps the dependence within each pair. At zero correlation, weaker moment conditions suffice. Outside this theory, a shared-sign example with zero density at the median shows that fitting can create association: the two fitted references err in the same direction and the fitted scale collapses, so distances that are independent in the population show large sample correlation. Within the theory, intervals can still undercover. For skewed lognormal laws, Wald intervals undercover even with the population references, and diagnostics point to dependence between the estimate and its standard error rather than to reference estimation. A Fisher transformation helps little. In a Gaussian benchmark, where reference estimation has no first-order effect, coverage estimates are .936–.946 for nominal .95 intervals. Fitted references are therefore part of the estimator and must be carried into inference, and strongly skewed distances need better-calibrated intervals.",
+    citation: `<pre><code>@misc{yao2026profile,
+  title = {Inference for robust-reference distance-profile correlation: regular theory and finite-sample behavior},
+  author = {Yao, Jialiang and Hoorn, Johan F.},
+  year = {2026},
+  eprint = {2612.00297},
+  archivePrefix = {arXiv},
+  primaryClass = {stat.ME},
+  url = {https://arxiv.org/abs/2612.00297}
+}</code></pre>`,
+    isNew: true,
+    isPreprint: true,
+    isSelected: true
+  },
+  {
     title: "Evolving dynamics of tuberculosis and emerging HIV co-infection in China: Age-period-cohort analysis and projections to 2035",
     authors: "Yang Zhu, Wenxi Wang, Tinglong Chen, Ruiwen Liu, <b>Jialiang Yao</b>, Yuqi Cai, Vivian Y. Guo, Jing Gu, Yuantao Hao, Stuart Gilmour, Chun Hao, Jinghua Li",
     venue: "Journal of Infection and Public Health, 19(6), 103236, 2026",
@@ -60,24 +82,6 @@ const fullPublications = getAllPublications();
 // Selected research and engineering projects
 const projects = [
   {
-    title: "ρ_P",
-    category: "research",
-    type: "Independent Methodological Research",
-    status: "Manuscript development",
-    role: "Independent researcher and developer",
-    description: "Inference for robust-reference distance-profile correlation (ρ_P), with complete influence-function theory, finite-sample simulation studies, and reproducible code and records accompanying the Yao–Hoorn manuscript.",
-    github: "https://github.com/Y36366363/rho_p",
-    homepage: "",
-    badges: [
-      {
-        url: "https://github.com/Y36366363/rho_p/stargazers",
-        img: "https://img.shields.io/github/stars/Y36366363/rho_p"
-      }
-    ],
-    isSelected: true
-  },
-
-  {
     title: "Asymmetric Information Puzzles",
     category: "research",
     type: "Strategic AI Evaluation Platform",
@@ -108,6 +112,24 @@ const projects = [
       {
         url: "https://github.com/Y36366363/Mafia_Werewolf_Lab/stargazers",
         img: "https://img.shields.io/github/stars/Y36366363/Mafia_Werewolf_Lab"
+      }
+    ],
+    isSelected: true
+  },
+
+  {
+    title: "ρ_P",
+    category: "research",
+    type: "Statistical Methodology",
+    status: "arXiv preprint",
+    role: "First author, with Johan F. Hoorn",
+    description: "We study how estimating a reference level for each variable affects the correlation between their absolute deviations. The repository includes the simulation records and handwritten derivations.",
+    github: "https://github.com/Y36366363/rho_p",
+    paper: "https://arxiv.org/abs/2612.00297",
+    badges: [
+      {
+        url: "https://github.com/Y36366363/rho_p/stargazers",
+        img: "https://img.shields.io/github/stars/Y36366363/rho_p"
       }
     ],
     isSelected: true
