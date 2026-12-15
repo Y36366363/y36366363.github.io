@@ -1,6 +1,28 @@
 // Publications
 const publications = [
   {
+    title: "Strategic Imitation of Public Votes in a Hidden-Role Game",
+    authors: "<b>Jialiang Yao</b>",
+    venue: "arXiv:2612.20800 [cs.MA], 2026",
+    links: [
+      { text: "arXiv", url: "https://arxiv.org/abs/2612.20800" },
+      { text: "Mafia Werewolf Lab", url: "https://github.com/Y36366363/Mafia_Werewolf_Lab" }
+    ],
+    abstract: "A mafia player can imitate an innocent player by casting the same vote. Can the town spot the imitation by also checking whom the voter publicly nominated? I varied nominations and votes independently in a 16-player simulation with scripted agents. Across 8,192 paired openings, checking both actions improved the town’s win rate by 2.45 percentage points over checking votes alone when the mafia copied only the vote, and by 2.42 points over checking nominations alone when it copied only the nomination. Both gains persisted in a fresh sample with a different night-targeting rule. When the mafia copied both actions, all three checks produced the same winners in each sample.",
+    citation: `<pre><code>@misc{yao2026strategic,
+  title = {Strategic Imitation of Public Votes in a Hidden-Role Game},
+  author = {Yao, Jialiang},
+  year = {2026},
+  eprint = {2612.20800},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.MA},
+  url = {https://arxiv.org/abs/2612.20800}
+}</code></pre>`,
+    isNew: true,
+    isPreprint: true,
+    isSelected: true
+  },
+  {
     title: "Inference for robust-reference distance-profile correlation: regular theory and finite-sample behavior",
     authors: "<b>Jialiang Yao</b> and Johan F. Hoorn",
     venue: "arXiv:2612.00297 [stat.ME], 2026",
@@ -107,6 +129,7 @@ const projects = [
     role: "Independent researcher and developer",
     description: "A controlled simulation platform studying how public claims, voting recommendations, and adversarial responses affect team outcomes in hidden-role games. Rule-based agents receive only permitted observations, and experiments use matched simulations and replay checks. The current implementation focuses on a police-mafia ruleset; LLM agents and Werewolf-specific roles are future extensions.",
     github: "https://github.com/Y36366363/Mafia_Werewolf_Lab",
+    paper: "https://arxiv.org/abs/2612.20800",
     homepage: "",
     badges: [
       {
