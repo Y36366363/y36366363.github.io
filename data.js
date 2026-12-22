@@ -1,6 +1,28 @@
 // Publications
 const publications = [
   {
+    title: "Can Players Follow the Equilibrium? Auditing Observation Rules in Imperfect-Information Games",
+    authors: "<b>Jialiang Yao</b>",
+    venue: "arXiv:2612.34651 [cs.GT], 2026",
+    links: [
+      { text: "arXiv", url: "https://arxiv.org/abs/2612.34651" },
+      { text: "Asymmetric Information Puzzles", url: "https://github.com/Y36366363/Asymmetric_Information_Puzzles" }
+    ],
+    abstract: "Can a player follow an optimal strategy using only the information the game allows? I audited observation rules in one-die Liar’s Dice and four-round Goofspiel. In Goofspiel, letting the second bidder see each sealed bid lowered the first bidder’s equilibrium value from 0 to −2 points. I identified 97 pairs of game histories that look identical to the second bidder under the original rules but require different response probabilities under every optimal strategy for that player in the game with revealed bids. I also tested how language models translate written rules into tables of what each player can see. Of the 240 tables, 19 were incorrect. Local checks missed 12 of those errors. Those 12 tables either exposed a private handbook or hid a public label.",
+    citation: `<pre><code>@misc{yao2026observation,
+  title = {Can Players Follow the Equilibrium? Auditing Observation Rules in Imperfect-Information Games},
+  author = {Yao, Jialiang},
+  year = {2026},
+  eprint = {2612.34651},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.GT},
+  url = {https://arxiv.org/abs/2612.34651}
+}</code></pre>`,
+    isNew: true,
+    isPreprint: true,
+    isSelected: true
+  },
+  {
     title: "Strategic Imitation of Public Votes in a Hidden-Role Game",
     authors: "<b>Jialiang Yao</b>",
     venue: "arXiv:2612.20800 [cs.MA], 2026",
@@ -109,8 +131,9 @@ const projects = [
     type: "Strategic AI Evaluation Platform",
     status: "Active research",
     role: "Independent researcher and developer",
-    description: "An auditable research platform for evaluating strategic AI agents across heterogeneous imperfect-information games. The current work emphasizes decision quality, belief calibration, exploitability, robustness, and reproducible cross-game transfer experiments.",
+    description: "I built this bilingual game lab to check what each player can see before evaluating how they play. In games such as Goofspiel and Liar’s Dice, I change one observation rule at a time and solve the game again to measure the effect on optimal play. I also test whether language models preserve those rules when they describe what players know.",
     github: "https://github.com/Y36366363/Asymmetric_Information_Puzzles",
+    paper: "https://arxiv.org/abs/2612.34651",
     homepage: "https://y36366363.github.io/Asymmetric_Information_Puzzles/",
     badges: [
       {

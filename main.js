@@ -183,7 +183,10 @@ function populateProjects(showAllBadges) {
     const badgeHtml = badges.map(badge =>
       `<a href="${badge.url}" target="_blank" rel="noopener"><img alt="stars" src="${badge.img}" loading="lazy" style="vertical-align:middle;" /></a>`
     ).join(' ');
-    li.innerHTML = `<strong><a href="${project.github}" target="_blank" rel="noopener">${project.title}</a></strong> ${badgeHtml}<br>${project.description}`;
+    const paperLink = project.paper
+      ? ` · <a href="${project.paper}" target="_blank" rel="noopener">arXiv preprint</a>`
+      : '';
+    li.innerHTML = `<strong><a href="${project.github}" target="_blank" rel="noopener">${project.title}</a></strong> ${badgeHtml}${paperLink}<br>${project.description}`;
     list.appendChild(li);
   });
 }
